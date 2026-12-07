@@ -2,7 +2,7 @@
 
 Physics student at Heidelberg University, working on ML for physical sensor and imaging data and on differentiable simulation.
 
-- **AstroAI Lab, Heidelberg:** differentiable MHD simulations in JAX; my Bachelor's thesis builds ML on top of them.
+- **AstroAI Lab, Heidelberg:** Bachelor's thesis on a neural sub-grid model that predicts the unresolved temperature structure inside coarse cells of differentiable JAX simulations.
 - **Zap Energy (summer 2026):** experimental diagnostics team. I built the interferometry analysis pipeline that is now the team's baseline diagnostic. That code is proprietary, so it isn't here.
 
 ### Projects
